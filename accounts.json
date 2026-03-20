@@ -1,0 +1,27 @@
+[
+  {
+    "accNo": 1001,
+    "accHolder": "Sivanshu Sinha",
+    "balance": 7000.0
+  },
+  {
+    "accNo": 1002,
+    "accHolder": "Sonu Roy",
+    "balance": 6000.0
+  },
+  {
+    "accNo": 1003,
+    "accHolder": "Yash Singh",
+    "balance": 8000.0
+  },
+  {
+    "accNo": 1004,
+    "accHolder": "Yuvraj Kumar",
+    "balance": 6500.0
+  },
+  {
+    "accNo": 1005,
+    "accHolder": "Sahil Sah",
+    "balance": 10000.0
+  }
+]
